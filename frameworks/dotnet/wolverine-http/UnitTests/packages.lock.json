@@ -4,13 +4,14 @@
     "net10.0": {
       "Alba": {
         "type": "Direct",
-        "requested": "[8.5.3, )",
-        "resolved": "8.5.3",
-        "contentHash": "E4YOI8oaY4MUP63Xhl+xzuViycIE8sIw5XlIRbbqJg7UV04RrA1crUEXt4Pj9ezzvaQZJxol2J8gMeUpykLRQw==",
+        "requested": "[9.0.0, )",
+        "resolved": "9.0.0",
+        "contentHash": "Xb2iAU66duAtu5shpjDK2kYotWCfP9NRYRSBlKxGBDKA26vO9ata0nNHw/N5YE1icprNcUox9wCOaPFtVhEwTg==",
         "dependencies": {
-          "IdentityModel": "6.2.0",
+          "Duende.IdentityModel": "8.1.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.0",
-          "Microsoft.AspNetCore.Mvc.Testing": "10.0.0"
+          "Microsoft.AspNetCore.Mvc.Testing": "10.0.0",
+          "Microsoft.Extensions.TimeProvider.Testing": "10.7.0"
         }
       },
       "Microsoft.AspNetCore.Mvc.Testing": {
@@ -130,6 +131,11 @@
         "resolved": "0.11.0",
         "contentHash": "ovNrFIuKTbeNYx+1Tne8DkY/nJ+bRoS0/bTrCBzeAuMvLbX2nJprwcdRqZIwwLRsaghqBU932QvJ6mryTycc/A=="
       },
+      "Duende.IdentityModel": {
+        "type": "Transitive",
+        "resolved": "8.1.0",
+        "contentHash": "ncmC2ISg0efTqY74xI6gaLKlv4mErT5ruYK262dkSnAv07g9qYC2++q7AWWs1FyP2c0YZ6LvUtcoJmxZqYyVrA=="
+      },
       "FastExpressionCompiler": {
         "type": "Transitive",
         "resolved": "5.4.1",
@@ -139,11 +145,6 @@
         "type": "Transitive",
         "resolved": "12.1.1",
         "contentHash": "EPpkIe1yh1a0OXyC100oOA8WMbZvqUu5plwhvYcb7oSELfyUZzfxV48BLhvs3kKo4NwG7MGLNgy1RJiYtT8Dpw=="
-      },
-      "IdentityModel": {
-        "type": "Transitive",
-        "resolved": "6.2.0",
-        "contentHash": "4AXZ6Tp+DNwrSSeBziiX/231i8ZpD77A9nEMyc68gLSCWG0kgWsIBeFquYcBebiIPkfB7GEXzCYuuLeR1QZJIQ=="
       },
       "ImTools": {
         "type": "Transitive",
@@ -523,6 +524,11 @@
         "type": "Transitive",
         "resolved": "10.0.12",
         "contentHash": "dYfCLR52UA+3DL7C4I/pvSaRPkNqxrUAQmbFL2u0zvYKKzqgrFCJl08Df+F1aYc8leu9JvpC9bsURUdpExcBXQ=="
+      },
+      "Microsoft.Extensions.TimeProvider.Testing": {
+        "type": "Transitive",
+        "resolved": "10.7.0",
+        "contentHash": "THd3CJ9e/ftm/3+Z69E51MQy4n46so4Zs/vUevMCYR5tjZsP+INqD4npXARVQwB2nnG+eQ8SI6ERLe/tn6gwSA=="
       },
       "Microsoft.IdentityModel.Abstractions": {
         "type": "Transitive",
