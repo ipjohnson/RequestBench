@@ -29,7 +29,7 @@
     <dependency>
       <groupId>com.microsoft.kiota</groupId>
       <artifactId>microsoft-kiota-bundle</artifactId>
-      <version>1.9.3</version>
+      <version>1.11.1</version>
     </dependency>
     <dependency>
       <groupId>jakarta.annotation</groupId>
@@ -59,7 +59,7 @@
           <plugin>
             <groupId>io.kiota</groupId>
             <artifactId>kiota-maven-plugin</artifactId>
-            <version>0.0.39</version>
+            <version>0.0.40</version>
             <executions>
               <execution>
                 <goals>
