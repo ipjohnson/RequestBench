@@ -43,23 +43,23 @@
       },
       "WolverineFx.Http": {
         "type": "Direct",
-        "requested": "[6.41.0, )",
-        "resolved": "6.41.0",
-        "contentHash": "551qF6A64biSGdytH8otCJJU/xTPNKNJw4hI9h6IwGRfAjKbsT/zuCmgqy/yTwZIvwQzEhodzNr6IeKgIgQRXA==",
+        "requested": "[7.2.0, )",
+        "resolved": "7.2.0",
+        "contentHash": "ftn5mxrN0zrklCkSWnas8AYPdY/D0sX+DczljqjGUKKDMDNxXnnVSTApXRobgJ4sbc9mh+hMdTqa7aFnvXT7rg==",
         "dependencies": {
-          "Asp.Versioning.Abstractions": "[10.0.0, 11.0.0)",
-          "JasperFx.SourceGenerator": "2.74.0",
-          "WolverineFx": "6.41.0"
+          "Asp.Versioning.Abstractions": "[10.0.0, 12.0.0)",
+          "JasperFx.SourceGenerator": "3.30.0",
+          "WolverineFx": "7.2.0"
         }
       },
       "WolverineFx.Http.FluentValidation": {
         "type": "Direct",
-        "requested": "[6.41.0, )",
-        "resolved": "6.41.0",
-        "contentHash": "H8xb3311E/y8b10v7XHeNz3/mJ0nSGNMOP88f6XvYb9M0nBoPXr12TX15x7CDW4u/fZiq4KDf8Xr7QVbkokSiQ==",
+        "requested": "[7.2.0, )",
+        "resolved": "7.2.0",
+        "contentHash": "H20eeDE7L9CNHKUtvmILRLmeXBq8sKrXkaVAmTaBBGQctLWm6Ap8p4wr78K5H+2ijld9HzoY7KbdDZsTk9MD+A==",
         "dependencies": {
-          "WolverineFx.FluentValidation": "6.41.0",
-          "WolverineFx.Http": "6.41.0"
+          "WolverineFx.FluentValidation": "7.2.0",
+          "WolverineFx.Http": "7.2.0"
         }
       },
       "Amazon.Lambda.APIGatewayEvents": {
@@ -126,8 +126,8 @@
       },
       "FastExpressionCompiler": {
         "type": "Transitive",
-        "resolved": "5.4.1",
-        "contentHash": "nqMykMspK5cQd35Y8ulQzAujxCcCwZVUne32pC5xNpXqrbPCuKOPMWkKHJ3LveAZPm6dsVvump0TJ1SZ9RzfTQ=="
+        "resolved": "6.0.0",
+        "contentHash": "EvY3eiWFnSYAUd4F4zvt3VTe8z75XxfqEUW3Fp2SsM1El4rfSNzah49/DLk6VlkL5yOLHZXf6XL19HQrcgTDxg=="
       },
       "ImTools": {
         "type": "Transitive",
@@ -136,10 +136,10 @@
       },
       "JasperFx": {
         "type": "Transitive",
-        "resolved": "2.74.0",
-        "contentHash": "HAQNeLQ+sz5k2lUPZSTbIqY07cKOkX10PgMwkYZG0ldDjt7q9cTcUS+5KMb+mdUGEEpm2EBPIfPOB/jhfGFVsw==",
+        "resolved": "3.30.0",
+        "contentHash": "B4TAhoR0862ZrWAtt8GzSJ8CyPCHCY7jTQp8lM/y10MunSnT93PANgd3ATec9CVI82+6e853Hfylew0QH+qpOQ==",
         "dependencies": {
-          "FastExpressionCompiler": "5.4.1",
+          "FastExpressionCompiler": "6.0.0",
           "ImTools": "4.0.0",
           "Microsoft.Bcl.TimeProvider": "10.0.0",
           "Polly.Core": "8.6.5",
@@ -148,16 +148,16 @@
       },
       "JasperFx.Events": {
         "type": "Transitive",
-        "resolved": "2.74.0",
-        "contentHash": "q/sf/Hokbuv6FaoIewt0yf5gdU43vhln8yYF5WHF3mHIeNnaIj34MTMD/5j+QC2it4KolKH7rPP2uDkSasS8UQ==",
+        "resolved": "3.30.0",
+        "contentHash": "63phSeWKS8hQvI/7iL5qChUA7eP2vUKhQuPf0Yuad+w4E6mWkLiryOlZYhLSWWxcB92smOGTfucTJPPQDzBWcQ==",
         "dependencies": {
-          "JasperFx": "2.74.0"
+          "JasperFx": "3.30.0"
         }
       },
       "JasperFx.SourceGenerator": {
         "type": "Transitive",
-        "resolved": "2.74.0",
-        "contentHash": "NbvpPmtnJoiP74nxDnxa+jmEh+KUezt260SBZKRzVGM2qaeqNfodVu1AgG+AptX4lK22ihAtME0ui6M0QSTz0w=="
+        "resolved": "3.30.0",
+        "contentHash": "asVr2400AIxd1JEDxU37NoFNdoJcBB0Oh/OfzduooY7sEPeoa3rc8zvJV3f/Os0jbqx3RnE32IffnVa6UYbqxw=="
       },
       "Microsoft.Bcl.TimeProvider": {
         "type": "Transitive",
@@ -199,23 +199,29 @@
       },
       "WolverineFx": {
         "type": "Transitive",
-        "resolved": "6.41.0",
-        "contentHash": "mVlx3qnfK78W5f2fpQHNDKX6lG0Z2UZ936mTTH4ExHjeYsBi3TP9bzYDbjhN58/xCEQrgijCgqISB+BgYFbTYQ==",
+        "resolved": "7.2.0",
+        "contentHash": "VjIs6fCdJA4vNdrgo+0fV/E0Xi5t+UnTYu7OTVcMmocKGYDVtUkTK5GZmZw6dsKjl8WjJD2KfUCLUSbztKv/FQ==",
         "dependencies": {
           "Cronos": "0.11.0",
-          "JasperFx": "2.74.0",
-          "JasperFx.Events": "2.74.0",
-          "JasperFx.SourceGenerator": "2.74.0",
-          "NewId": "4.0.1"
+          "JasperFx": "3.30.0",
+          "JasperFx.Events": "3.30.0",
+          "JasperFx.SourceGenerator": "3.30.0",
+          "NewId": "4.0.1",
+          "WolverineFx.Analyzers": "7.2.0"
         }
+      },
+      "WolverineFx.Analyzers": {
+        "type": "Transitive",
+        "resolved": "7.2.0",
+        "contentHash": "VTWqTfwp49nY1K0aqXwVXN/oook1HQUBcQ4T9+GTwOAx+1KOD3pVwzQuvJriQ3hYFyMNgZBaopwWg3tkaACrag=="
       },
       "WolverineFx.FluentValidation": {
         "type": "Transitive",
-        "resolved": "6.41.0",
-        "contentHash": "+qg428/V/HaHbcSJpJJeKj0ECQkbxuQFUZYDtlfj5h3FKPgm1I+y9ImzsoB2ZZVe9lSqsAyPLpUY74JIFfaB9A==",
+        "resolved": "7.2.0",
+        "contentHash": "eC8R33Nr42no9VbS7Ec4/+8iT8T8DyCwYptk4n6Sd6qvAkPD0Q4OF0p3DnNeujUwTU9SV+6WsTdSTRc1qrDP8w==",
         "dependencies": {
           "FluentValidation": "12.0.0",
-          "WolverineFx": "6.41.0"
+          "WolverineFx": "7.2.0"
         }
       }
     }
